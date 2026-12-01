@@ -70,7 +70,6 @@ export default function AdminUsersPage() {
                 Zarządzanie użytkownikami
             </h1>
 
-            {/* Wyszukiwanie i sortowanie */}
             <div className="mb-5 flex gap-3 flex-wrap">
                 <input
                     type="text"

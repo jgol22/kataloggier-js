@@ -13,10 +13,10 @@ export default function GameDetailsPage() {
     const [newRating, setNewRating] = useState(5);
     const [submitting, setSubmitting] = useState(false);
 
-    // Zakładki
+
     const [activeTab, setActiveTab] = useState('comments');
 
-    // Dyskusje
+
     const [discussions, setDiscussions] = useState([]);
     const [showNewDiscussion, setShowNewDiscussion] = useState(false);
     const [newDiscussionTitle, setNewDiscussionTitle] = useState("");
@@ -311,7 +311,6 @@ export default function GameDetailsPage() {
                     </button>
                 </div>
 
-                {/* KOMENTARZE */}
                 {activeTab === 'comments' && (
                     <div className="space-y-4">
                         {user.role === "guest" && (

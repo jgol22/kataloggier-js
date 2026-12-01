@@ -15,7 +15,6 @@ export default function AdminPendingGamesPage() {
         try {
             const response = await adminAPI.getPendingProposals();
             const proposalsData = response.data.results || response.data;
-            // Filtruj tylko pending
             const pending = Array.isArray(proposalsData)
                 ? proposalsData.filter((p) => p.status === "pending")
                 : [];

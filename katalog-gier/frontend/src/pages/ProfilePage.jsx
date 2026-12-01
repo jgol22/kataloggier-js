@@ -8,7 +8,7 @@ export default function ProfilePage() {
     const { user, activity } = useAuth();
     const { comments, favorites } = activity;
 
-    // Unikalne gry, które user ocenił/skomentował
+    
     const ratedGamesMap = new Map();
     comments.forEach((c) => {
         if (!ratedGamesMap.has(c.game)) {

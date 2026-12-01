@@ -7,7 +7,6 @@ export default function AdminCommentsPage() {
     const [comments, setComments] = useState([]);
     const [loading, setLoading] = useState(true);
 
-    // Wyszukiwanie i sortowanie
     const [search, setSearch] = useState("");
     const [ordering, setOrdering] = useState("-created_at");
 
