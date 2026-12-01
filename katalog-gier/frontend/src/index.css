@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-base: 15 17 23;
+  --c-surface: 23 26 35;
+  --c-surface2: 31 35 48;
+  --c-line: 45 50 66;
+  --c-fg: 236 231 220;
+  --c-muted: 154 150 160;
+  --c-gold: 226 176 74;
+  --c-wine: 196 74 92;
+  color-scheme: dark;
+}
+
+[data-theme="light"],
+.light {
+  --c-base: 246 241 231;
+  --c-surface: 255 252 245;
+  --c-surface2: 237 230 216;
+  --c-line: 220 210 190;
+  --c-fg: 33 29 26;
+  --c-muted: 107 98 88;
+  --c-gold: 168 118 24;
+  --c-wine: 139 46 60;
+  color-scheme: light;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas text-fg font-sans antialiased;
+    background-image: radial-gradient(ellipse at top, rgb(var(--c-gold) / 0.08), transparent 55%);
+    background-attachment: fixed;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-line rounded-2xl;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold rounded-lg bg-gold text-canvas hover:brightness-110 transition disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-line text-fg hover:border-gold/60 hover:bg-surface2 transition;
+  }
+  .input {
+    @apply w-full px-3 py-2 text-sm rounded-lg bg-surface2 border border-line text-fg placeholder:text-muted focus:outline-none focus:border-gold/70 focus:ring-1 focus:ring-gold/40;
+  }
+}
